@@ -116,7 +116,7 @@ library and driver versions; do not treat the table as a leaderboard.
   comparison.
 - The validation accuracy is 0.995-1.000, so calibration metrics are dominated
   by the saturation. Hard labels push confidence to ~1.0 and therefore report
-  near-zero ECE; soft labels inherit the teacher's 0.72-0.90 ceiling and look
+  near-zero ECE; soft labels inherit the teacher's 0.52-0.90 ceiling and look
   under-confident on an all-correct set.
 - Laya fits its temperature and abstention thresholds on only 60 items
   (27 Choice, 33 Noul); the trainer emits a warning about this.

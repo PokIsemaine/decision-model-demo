@@ -18,9 +18,9 @@ cannot answer which training route is better.
 The calibration column is the useful negative example. The hard-label model
 pushes almost every prediction to confidence 1.0. Because the validation set
 has no errors, its ECE is almost zero. The soft-label model learns the
-teacher's maximum probabilities of roughly 0.72-0.90, so on the same all-correct
-set it is systematically under-confident and reports an ECE of 0.243. Laya's
-RLCD run behaves like the soft-label run on calibration and makes one error.
+teacher's maximum probabilities of 0.52-0.90, so on the same all-correct set it
+is systematically under-confident and reports an ECE of 0.243. Laya's RLCD run
+behaves like the soft-label run on calibration and makes one error.
 
 Reading ECE alone would therefore rank the most overconfident model first. The
 ranking only becomes meaningful on a harder evaluation set with realistic
