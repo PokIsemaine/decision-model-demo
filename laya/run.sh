@@ -6,7 +6,7 @@ PY="${PYTHON:-$ROOT/.venv/bin/python}"
 if [[ ! -x "$PY" ]]; then
   PY=python3
 fi
-"$PY" -m pip install -q -r "$ROOT/requirements-laya.txt"
+uv pip install --python "$PY" -q -r "$ROOT/requirements-laya.txt"
 "$PY" "$ROOT/data/make_tickets.py" --out "$ROOT/data/generated"
 
 OUT="$ROOT/runs/laya_rlcd"

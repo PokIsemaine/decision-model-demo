@@ -16,4 +16,4 @@ fi
 
 git -C "$VERDICT_REPO" fetch --quiet origin
 git -C "$VERDICT_REPO" checkout --quiet "$VERDICT_COMMIT"
-"$PY" -m pip install -q --no-deps -e "$VERDICT_REPO"
+uv pip install --python "$PY" -q --no-deps -e "$VERDICT_REPO"

@@ -1,7 +1,7 @@
 # Decision Model Demo
 
-This repository is the experiment companion for the article
-[从规则到决策模型](https://github.com/PokIsemaine/blog/blob/main/content/blog/decision-models/zh.mdx).
+This repository is the experiment companion for the decision-models article in
+[PokIsemaine/blog issue #13](https://github.com/PokIsemaine/blog/issues/13).
 It trains and evaluates two typed decision-model routes on the same synthetic
 support-ticket fixture:
 
