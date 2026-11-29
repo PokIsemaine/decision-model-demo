@@ -1,0 +1,15 @@
+{
+  "route": {
+    "type": "choice",
+    "instructions": "Which team should handle this ticket?",
+    "criteria": {
+      "refund": "refunds, duplicate charges, or money-back requests",
+      "quality": "damaged, broken, or defective items",
+      "logistics": "delivery, tracking, or shipping delays"
+    }
+  },
+  "safety": {
+    "type": "noul",
+    "instructions": "Does the ticket report a safety risk?"
+  }
+}

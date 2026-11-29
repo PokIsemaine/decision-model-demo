@@ -1,0 +1,200 @@
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7279185652732849, "probs": [0.1320096105337143, 0.7279185652732849, 0.1400717794895172]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8426886200904846, "probs": [0.8426886200904846, 0.1573113650083542]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.6935151815414429, "probs": [0.14800770580768585, 0.6935151815414429, 0.15847711265087128]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8038296699523926, "probs": [0.8038296699523926, 0.19617033004760742]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7496840357780457, "probs": [0.14403444528579712, 0.10628151893615723, 0.7496840357780457]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8124470710754395, "probs": [0.8124470710754395, 0.18755292892456055]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.771844744682312, "probs": [0.10771065205335617, 0.12044461071491241, 0.771844744682312]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7369330525398254, "probs": [0.7369330525398254, 0.26306697726249695]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7596956491470337, "probs": [0.11416120082139969, 0.7596956491470337, 0.12614312767982483]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8175934553146362, "probs": [0.8175934553146362, 0.18240652978420258]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.7751860618591309, "probs": [0.7751860618591309, 0.09887750446796417, 0.12593644857406616]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.771703839302063, "probs": [0.771703839302063, 0.228296160697937]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.8028230667114258, "probs": [0.8028230667114258, 0.09957258403301239, 0.09760431200265884]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.6613594889640808, "probs": [0.3386405408382416, 0.6613594889640808]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7388762831687927, "probs": [0.1451367884874344, 0.11598687618970871, 0.7388762831687927]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8056576251983643, "probs": [0.8056576251983643, 0.19434235990047455]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7669937014579773, "probs": [0.11077655851840973, 0.1222296804189682, 0.7669937014579773]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7241848707199097, "probs": [0.7241848707199097, 0.27581512928009033]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.8046771287918091, "probs": [0.8046771287918091, 0.09993822872638702, 0.09538466483354568]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7536059617996216, "probs": [0.7536059617996216, 0.24639403820037842]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7436289191246033, "probs": [0.155324324965477, 0.10104680806398392, 0.7436289191246033]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8028927445411682, "probs": [0.8028927445411682, 0.1971072256565094]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7200249433517456, "probs": [0.11670202761888504, 0.16327305138111115, 0.7200249433517456]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7839611172676086, "probs": [0.21603894233703613, 0.7839611172676086]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7444084882736206, "probs": [0.1172180101275444, 0.7444084882736206, 0.1383734941482544]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8047230243682861, "probs": [0.8047230243682861, 0.19527696073055267]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.8013586401939392, "probs": [0.09261765331029892, 0.10602369159460068, 0.8013586401939392]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7958899736404419, "probs": [0.7958899736404419, 0.2041100412607193]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7469874620437622, "probs": [0.13323919475078583, 0.11977338045835495, 0.7469874620437622]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.6398857235908508, "probs": [0.36011427640914917, 0.6398857235908508]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.7758080959320068, "probs": [0.7758080959320068, 0.09970777481794357, 0.12448417395353317]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7716493606567383, "probs": [0.7716493606567383, 0.2283506840467453]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.6829168200492859, "probs": [0.6829168200492859, 0.15796297788619995, 0.15912021696567535]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7314659357070923, "probs": [0.26853400468826294, 0.7314659357070923]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7555608749389648, "probs": [0.1188451424241066, 0.7555608749389648, 0.12559394538402557]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8143994808197021, "probs": [0.8143994808197021, 0.18560047447681427]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7398893237113953, "probs": [0.11513234674930573, 0.7398893237113953, 0.14497824013233185]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7682657837867737, "probs": [0.7682657837867737, 0.23173421621322632]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7344250082969666, "probs": [0.13717307150363922, 0.7344250082969666, 0.1284019947052002]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8084586262702942, "probs": [0.8084586262702942, 0.1915413737297058]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7743953466415405, "probs": [0.11040818691253662, 0.11519648879766464, 0.7743953466415405]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7957069873809814, "probs": [0.7957069873809814, 0.20429304242134094]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.7885623574256897, "probs": [0.7885623574256897, 0.09396390616893768, 0.11747371405363083]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7809833288192749, "probs": [0.7809833288192749, 0.2190166711807251]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7188118100166321, "probs": [0.13966108858585358, 0.7188118100166321, 0.14152710139751434]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8078190684318542, "probs": [0.8078190684318542, 0.19218099117279053]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7330540418624878, "probs": [0.1372373253107071, 0.7330540418624878, 0.12970861792564392]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7915768027305603, "probs": [0.7915768027305603, 0.2084231972694397]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.7850509881973267, "probs": [0.7850509881973267, 0.09482141584157944, 0.1201276183128357]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7833960652351379, "probs": [0.7833960652351379, 0.21660399436950684]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.708940327167511, "probs": [0.1482621282339096, 0.708940327167511, 0.1427975296974182]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8114144802093506, "probs": [0.8114144802093506, 0.188585564494133]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.7796288132667542, "probs": [0.7796288132667542, 0.0984203964471817, 0.12195083498954773]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7835013270378113, "probs": [0.7835013270378113, 0.21649868786334991]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.8009608387947083, "probs": [0.09768425673246384, 0.10135485231876373, 0.8009608387947083]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8069040775299072, "probs": [0.8069040775299072, 0.19309593737125397]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7339067459106445, "probs": [0.13435138761997223, 0.7339067459106445, 0.13174183666706085]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7738993763923645, "probs": [0.7738993763923645, 0.22610066831111908]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7680909633636475, "probs": [0.10283079743385315, 0.12907817959785461, 0.7680909633636475]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7284207344055176, "probs": [0.7284207344055176, 0.2715793251991272]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.618515133857727, "probs": [0.1855504959821701, 0.618515133857727, 0.19593437016010284]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7522696256637573, "probs": [0.24773041903972626, 0.7522696256637573]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7712392210960388, "probs": [0.10898350179195404, 0.11977720260620117, 0.7712392210960388]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.763205349445343, "probs": [0.763205349445343, 0.2367946356534958]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7699731588363647, "probs": [0.10804550349712372, 0.12198134511709213, 0.7699731588363647]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7423362135887146, "probs": [0.7423362135887146, 0.257663756608963]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.7867887616157532, "probs": [0.7867887616157532, 0.10610689222812653, 0.10710427910089493]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7516263723373413, "probs": [0.2483736276626587, 0.7516263723373413]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.8082121014595032, "probs": [0.8082121014595032, 0.09667862951755524, 0.09510926157236099]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7570098042488098, "probs": [0.7570098042488098, 0.24299019575119019]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7463082671165466, "probs": [0.13653075695037842, 0.11716102808713913, 0.7463082671165466]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.817695140838623, "probs": [0.817695140838623, 0.18230482935905457]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.8054108619689941, "probs": [0.8054108619689941, 0.09253227710723877, 0.1020568385720253]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7470671534538269, "probs": [0.7470671534538269, 0.2529327869415283]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7196515798568726, "probs": [0.1159607395529747, 0.7196515798568726, 0.16438765823841095]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8296511769294739, "probs": [0.8296511769294739, 0.17034879326820374]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7477676868438721, "probs": [0.14058636128902435, 0.11164599657058716, 0.7477676868438721]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8131928443908691, "probs": [0.8131928443908691, 0.18680712580680847]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7964364886283875, "probs": [0.09660502523183823, 0.10695845633745193, 0.7964364886283875]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7937288880348206, "probs": [0.7937288880348206, 0.20627108216285706]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.6771076917648315, "probs": [0.15234079957008362, 0.6771076917648315, 0.17055149376392365]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7704653739929199, "probs": [0.22953464090824127, 0.7704653739929199]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7472550868988037, "probs": [0.12087421864271164, 0.13187076151371002, 0.7472550868988037]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7401768565177917, "probs": [0.25982317328453064, 0.7401768565177917]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.7936027646064758, "probs": [0.7936027646064758, 0.09858980029821396, 0.10780744254589081]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7399515509605408, "probs": [0.7399515509605408, 0.26004844903945923]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.7061905860900879, "probs": [0.7061905860900879, 0.1344565600156784, 0.1593528389930725]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.6827695965766907, "probs": [0.3172304034233093, 0.6827695965766907]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7686273455619812, "probs": [0.12087033689022064, 0.11050232499837875, 0.7686273455619812]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7452154159545898, "probs": [0.7452154159545898, 0.25478461384773254]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7599620819091797, "probs": [0.13618825376033783, 0.10384969413280487, 0.7599620819091797]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8137220144271851, "probs": [0.8137220144271851, 0.18627803027629852]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7185705900192261, "probs": [0.1175016313791275, 0.1639278531074524, 0.7185705900192261]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7036223411560059, "probs": [0.29637762904167175, 0.7036223411560059]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7373072504997253, "probs": [0.12735623121261597, 0.13533654808998108, 0.7373072504997253]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7327314019203186, "probs": [0.7327314019203186, 0.26726865768432617]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7353397607803345, "probs": [0.1307593733072281, 0.7353397607803345, 0.13390088081359863]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8158522248268127, "probs": [0.8158522248268127, 0.18414777517318726]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7225226759910583, "probs": [0.15177835524082184, 0.1256989687681198, 0.7225226759910583]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7280824780464172, "probs": [0.2719174921512604, 0.7280824780464172]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7463756203651428, "probs": [0.12385400384664536, 0.7463756203651428, 0.129770427942276]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8356507420539856, "probs": [0.8356507420539856, 0.16434921324253082]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.713161289691925, "probs": [0.129985511302948, 0.713161289691925, 0.15685324370861053]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7529827356338501, "probs": [0.2470172643661499, 0.7529827356338501]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.6152515411376953, "probs": [0.21214815974235535, 0.6152515411376953, 0.17260028421878815]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7127777338027954, "probs": [0.2872222661972046, 0.7127777338027954]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.6840811371803284, "probs": [0.12714171409606934, 0.6840811371803284, 0.18877708911895752]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8333867192268372, "probs": [0.8333867192268372, 0.16661332547664642]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.6330522894859314, "probs": [0.18064403533935547, 0.6330522894859314, 0.18630367517471313]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7370923161506653, "probs": [0.2629077136516571, 0.7370923161506653]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7076623439788818, "probs": [0.11042746901512146, 0.7076623439788818, 0.18191026151180267]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8260998725891113, "probs": [0.8260998725891113, 0.17390015721321106]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7736985087394714, "probs": [0.11109664291143417, 0.11520479619503021, 0.7736985087394714]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.819189190864563, "probs": [0.819189190864563, 0.1808108240365982]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7154624462127686, "probs": [0.14321300387382507, 0.7154624462127686, 0.14132452011108398]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8334953188896179, "probs": [0.8334953188896179, 0.1665046513080597]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7372967004776001, "probs": [0.12215706706047058, 0.14054624736309052, 0.7372967004776001]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7825801968574524, "probs": [0.21741975843906403, 0.7825801968574524]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.8148114681243896, "probs": [0.8148114681243896, 0.0875396877527237, 0.09764891862869263]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7718245387077332, "probs": [0.7718245387077332, 0.22817546129226685]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.771604061126709, "probs": [0.110063835978508, 0.11833205819129944, 0.771604061126709]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7898449301719666, "probs": [0.7898449301719666, 0.21015512943267822]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.758883535861969, "probs": [0.758883535861969, 0.10883510112762451, 0.13228140771389008]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.746188223361969, "probs": [0.746188223361969, 0.25381171703338623]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.6792142391204834, "probs": [0.1507841795682907, 0.6792142391204834, 0.1700015664100647]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.794160008430481, "probs": [0.794160008430481, 0.20583997666835785]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.6949331760406494, "probs": [0.1589231938123703, 0.6949331760406494, 0.1461435854434967]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8298935294151306, "probs": [0.8298935294151306, 0.1701064109802246]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7365279197692871, "probs": [0.12450137734413147, 0.7365279197692871, 0.1389707624912262]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8281227946281433, "probs": [0.8281227946281433, 0.17187722027301788]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7410770058631897, "probs": [0.13129231333732605, 0.7410770058631897, 0.12763068079948425]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8271968364715576, "probs": [0.8271968364715576, 0.1728031188249588]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.7989242672920227, "probs": [0.7989242672920227, 0.08948764204978943, 0.11158816516399384]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7683706283569336, "probs": [0.7683706283569336, 0.2316293865442276]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7707539796829224, "probs": [0.11313426494598389, 0.11611180752515793, 0.7707539796829224]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7427898645401001, "probs": [0.7427898645401001, 0.2572101056575775]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.689441978931427, "probs": [0.689441978931427, 0.14826832711696625, 0.16228963434696198]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7269696593284607, "probs": [0.2730303406715393, 0.7269696593284607]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.6905815005302429, "probs": [0.6905815005302429, 0.14949674904346466, 0.1599217802286148]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.6939358115196228, "probs": [0.3060641288757324, 0.6939358115196228]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.7704440355300903, "probs": [0.7704440355300903, 0.10351341962814331, 0.12604251503944397]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7595030069351196, "probs": [0.7595030069351196, 0.24049700796604156]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7186952233314514, "probs": [0.12476884573698044, 0.7186952233314514, 0.15653593838214874]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8031409382820129, "probs": [0.8031409382820129, 0.19685903191566467]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7393509149551392, "probs": [0.15205135941505432, 0.10859770327806473, 0.7393509149551392]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7909430861473083, "probs": [0.7909430861473083, 0.20905689895153046]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7174885272979736, "probs": [0.14125043153762817, 0.7174885272979736, 0.14126107096672058]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8231483101844788, "probs": [0.8231483101844788, 0.17685173451900482]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7453414797782898, "probs": [0.15195441246032715, 0.10270415991544724, 0.7453414797782898]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8017999529838562, "probs": [0.8017999529838562, 0.19820010662078857]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7695059776306152, "probs": [0.11404513567686081, 0.11644890159368515, 0.7695059776306152]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7127664685249329, "probs": [0.7127664685249329, 0.28723353147506714]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7215916514396667, "probs": [0.15587028861045837, 0.12253808230161667, 0.7215916514396667]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.6732643246650696, "probs": [0.3267357051372528, 0.6732643246650696]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7945173382759094, "probs": [0.09881564229726791, 0.10666701942682266, 0.7945173382759094]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8077948689460754, "probs": [0.8077948689460754, 0.19220517575740814]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7327602505683899, "probs": [0.1374499350786209, 0.7327602505683899, 0.129789799451828]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8069453835487366, "probs": [0.8069453835487366, 0.19305460155010223]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.7353101968765259, "probs": [0.7353101968765259, 0.134522944688797, 0.13016684353351593]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7856852412223816, "probs": [0.7856852412223816, 0.2143147736787796]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7940325140953064, "probs": [0.09570982307195663, 0.11025762557983398, 0.7940325140953064]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8088952898979187, "probs": [0.8088952898979187, 0.19110475480556488]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7334991097450256, "probs": [0.11006723344326019, 0.15643362700939178, 0.7334991097450256]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7702041864395142, "probs": [0.22979576885700226, 0.7702041864395142]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7654024958610535, "probs": [0.1340591460466385, 0.10053834319114685, 0.7654024958610535]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.743057131767273, "probs": [0.25694289803504944, 0.743057131767273]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7693924903869629, "probs": [0.1088491901755333, 0.12175824493169785, 0.7693924903869629]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7237196564674377, "probs": [0.7237196564674377, 0.27628031373023987]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7512753009796143, "probs": [0.11321898549795151, 0.13550569117069244, 0.7512753009796143]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7568763494491577, "probs": [0.24312369525432587, 0.7568763494491577]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7341689467430115, "probs": [0.13529473543167114, 0.13053631782531738, 0.7341689467430115]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.753197968006134, "probs": [0.753197968006134, 0.24680210649967194]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7393218874931335, "probs": [0.14349868893623352, 0.11717941612005234, 0.7393218874931335]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7681839466094971, "probs": [0.23181602358818054, 0.7681839466094971]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.6249406337738037, "probs": [0.2040548473596573, 0.6249406337738037, 0.1710045337677002]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.6929249167442322, "probs": [0.3070751130580902, 0.6929249167442322]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7354087829589844, "probs": [0.15167078375816345, 0.11292044073343277, 0.7354087829589844]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7955486178398132, "probs": [0.7955486178398132, 0.20445138216018677]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7693840265274048, "probs": [0.10901002585887909, 0.12160591781139374, 0.7693840265274048]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7698034048080444, "probs": [0.7698034048080444, 0.2301965206861496]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.6716917753219604, "probs": [0.15899118781089783, 0.6716917753219604, 0.1693170666694641]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8089805245399475, "probs": [0.8089805245399475, 0.1910194605588913]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.7977741360664368, "probs": [0.7977741360664368, 0.09055789560079575, 0.1116679236292839]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7583929300308228, "probs": [0.7583929300308228, 0.24160704016685486]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.7417348027229309, "probs": [0.7417348027229309, 0.12542422115802765, 0.13284100592136383]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7473812103271484, "probs": [0.7473812103271484, 0.25261884927749634]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.6929168105125427, "probs": [0.6929168105125427, 0.15096478164196014, 0.15611842274665833]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.6981315612792969, "probs": [0.30186837911605835, 0.6981315612792969]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.6248356103897095, "probs": [0.1990097463130951, 0.6248356103897095, 0.17615462839603424]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7365914583206177, "probs": [0.26340848207473755, 0.7365914583206177]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7260640263557434, "probs": [0.12432965636253357, 0.14960642158985138, 0.7260640263557434]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 1, "pred": 1, "conf": 0.7767759561538696, "probs": [0.2232239991426468, 0.7767759561538696]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7807814478874207, "probs": [0.1100836843252182, 0.10913484543561935, 0.7807814478874207]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8011212348937988, "probs": [0.8011212348937988, 0.1988787055015564]}
+{"task": "ticket_route", "question_id": "route", "gold": 1, "pred": 1, "conf": 0.7277405261993408, "probs": [0.13707537949085236, 0.7277405261993408, 0.135184183716774]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.8129999041557312, "probs": [0.8129999041557312, 0.18700003623962402]}
+{"task": "ticket_route", "question_id": "route", "gold": 0, "pred": 0, "conf": 0.7548887729644775, "probs": [0.7548887729644775, 0.1196049153804779, 0.12550631165504456]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.7534984946250916, "probs": [0.7534984946250916, 0.24650149047374725]}
+{"task": "ticket_route", "question_id": "route", "gold": 2, "pred": 2, "conf": 0.7397896647453308, "probs": [0.14921215176582336, 0.11099811643362045, 0.7397896647453308]}
+{"task": "ticket_safety", "question_id": "safety", "gold": 0, "pred": 0, "conf": 0.804389238357544, "probs": [0.804389238357544, 0.19561071693897247]}

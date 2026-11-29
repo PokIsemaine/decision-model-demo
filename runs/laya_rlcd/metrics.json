@@ -1,0 +1,68 @@
+{
+  "n": 200,
+  "accuracy": 0.995,
+  "ece": 0.249613,
+  "coverage": {
+    "0.5": {
+      "n": 200,
+      "coverage": 1.0,
+      "risk": 0.0050000000000000044
+    },
+    "0.7": {
+      "n": 196,
+      "coverage": 0.98,
+      "risk": 0.0
+    },
+    "0.9": {
+      "n": 0,
+      "coverage": 0.0,
+      "risk": null
+    }
+  },
+  "by_task": {
+    "ticket_route": {
+      "n": 100,
+      "accuracy": 1,
+      "ece": 0.25194999999999995,
+      "coverage": {
+        "0.5": {
+          "n": 100,
+          "coverage": 1.0,
+          "risk": 0.0
+        },
+        "0.7": {
+          "n": 98,
+          "coverage": 0.98,
+          "risk": 0.0
+        },
+        "0.9": {
+          "n": 0,
+          "coverage": 0.0,
+          "risk": null
+        }
+      }
+    },
+    "ticket_safety": {
+      "n": 100,
+      "accuracy": 0.99,
+      "ece": 0.24727600000000002,
+      "coverage": {
+        "0.5": {
+          "n": 100,
+          "coverage": 1.0,
+          "risk": 0.010000000000000009
+        },
+        "0.7": {
+          "n": 98,
+          "coverage": 0.98,
+          "risk": 0.0
+        },
+        "0.9": {
+          "n": 0,
+          "coverage": 0.0,
+          "risk": null
+        }
+      }
+    }
+  }
+}
