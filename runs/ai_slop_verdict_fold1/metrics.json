@@ -1,0 +1,156 @@
+{
+  "ranking": {
+    "roc_auc": 0.8425925925925926,
+    "pr_auc": 0.6277439574314573,
+    "prevalence": 0.25
+  },
+  "calibration": {
+    "ece": 0.20230576240768033,
+    "brier": 0.1678633047281611
+  },
+  "argmax_0_5": {
+    "threshold": 0.5,
+    "n": 48,
+    "tp": 0,
+    "fp": 0,
+    "tn": 36,
+    "fn": 12,
+    "alerts": 0,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.75,
+    "alert_rate": 0.0,
+    "miss_rate": 1.0
+  },
+  "action": {
+    "threshold": 0.65,
+    "n": 48,
+    "tp": 0,
+    "fp": 0,
+    "tn": 36,
+    "fn": 12,
+    "alerts": 0,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.75,
+    "alert_rate": 0.0,
+    "miss_rate": 1.0
+  },
+  "selective": {
+    "coverage": 0.5208333333333334,
+    "risk": 0.08,
+    "n": 25
+  },
+  "no_skill": {
+    "all_human": {
+      "accuracy": 0.75,
+      "f1": null,
+      "pr_auc": 0.25,
+      "brier": 0.25
+    },
+    "all_ai": {
+      "accuracy": 0.25,
+      "f1": 0.4
+    }
+  },
+  "positives": 12,
+  "by_fold": {
+    "1": {
+      "ranking": {
+        "roc_auc": 0.8425925925925926,
+        "pr_auc": 0.6277439574314573,
+        "prevalence": 0.25
+      },
+      "calibration": {
+        "ece": 0.20230576240768033,
+        "brier": 0.1678633047281611
+      },
+      "argmax_0_5": {
+        "threshold": 0.5,
+        "n": 48,
+        "tp": 0,
+        "fp": 0,
+        "tn": 36,
+        "fn": 12,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "accuracy": 0.75,
+        "alert_rate": 0.0,
+        "miss_rate": 1.0
+      },
+      "action": {
+        "threshold": 0.65,
+        "n": 48,
+        "tp": 0,
+        "fp": 0,
+        "tn": 36,
+        "fn": 12,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "accuracy": 0.75,
+        "alert_rate": 0.0,
+        "miss_rate": 1.0
+      },
+      "selective": {
+        "coverage": 0.5208333333333334,
+        "risk": 0.08,
+        "n": 25
+      },
+      "no_skill": {
+        "all_human": {
+          "accuracy": 0.75,
+          "f1": null,
+          "pr_auc": 0.25,
+          "brier": 0.25
+        },
+        "all_ai": {
+          "accuracy": 0.25,
+          "f1": 0.4
+        }
+      },
+      "positives": 12
+    }
+  },
+  "fold_mean_sd": {
+    "f1": [
+      NaN,
+      NaN
+    ],
+    "pr_auc": [
+      0.6277439574314573,
+      0.0
+    ],
+    "brier": [
+      0.1678633047281611,
+      0.0
+    ]
+  },
+  "cluster_bootstrap_95": {
+    "f1": [
+      null,
+      null
+    ],
+    "pr_auc": [
+      0.0711692084241104,
+      0.8521260972838376
+    ],
+    "roc_auc": [
+      0.4057142857142857,
+      0.9012987012987013
+    ],
+    "brier": [
+      0.10702730509596575,
+      0.24807551125764496
+    ],
+    "ece": [
+      0.15764002551635103,
+      0.2606971401608352
+    ]
+  }
+}

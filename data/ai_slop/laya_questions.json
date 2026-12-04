@@ -1,0 +1,6 @@
+{
+  "ai_slop": {
+    "type": "noul",
+    "instructions": "这条 X (Twitter) 回复是否属于 AI Slop：由 AI 自动生成，或由 AI 辅助批量刷互动？请结合原帖、回复正文、作者名称、handle 和蓝V状态判断。"
+  }
+}

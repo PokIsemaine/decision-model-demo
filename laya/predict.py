@@ -34,11 +34,20 @@ def main() -> None:
     parser.add_argument("--ckpt", required=True)
     parser.add_argument("--data", default="data/generated/laya_val.jsonl")
     parser.add_argument("--out", default="runs/laya_rlcd/preds.jsonl")
+    parser.add_argument("--questions")
+    parser.add_argument("--max-len", type=int)
     args = parser.parse_args()
 
     checkpoint = Path(args.ckpt)
-    agent = laya.load(str(checkpoint))
-    questions = json.loads((checkpoint / "questions.json").read_text(encoding="utf-8"))
+    agent = laya.load(str(checkpoint), vegaml=False)
+    if args.max_len is not None:
+        if args.max_len <= 0:
+            raise ValueError("--max-len must be positive")
+        agent.cfg["max_len"] = args.max_len
+    if args.questions:
+        questions = json.loads(Path(args.questions).read_text(encoding="utf-8"))
+    else:
+        questions = json.loads((checkpoint / "questions.json").read_text(encoding="utf-8"))
 
     out_rows = []
     for line in Path(args.data).read_text(encoding="utf-8").splitlines():
@@ -56,10 +65,14 @@ def main() -> None:
                 probs_dict = answer["probabilities"]
                 probs = [float(probs_dict.get(key, 0.0)) for key in keys]
             pred = max(range(len(probs)), key=probs.__getitem__)
+            meta = row.get("meta") or {}
             out_rows.append(
                 {
-                    "task": f"ticket_{qid}",
+                    "task": row.get("task", f"ticket_{qid}"),
                     "question_id": qid,
+                    "reply_id": meta.get("reply_id"),
+                    "post_id": meta.get("post_id"),
+                    "fold": meta.get("fold"),
                     "gold": gold_index(question, row["expected"][qid]),
                     "pred": pred,
                     "conf": probs[pred],

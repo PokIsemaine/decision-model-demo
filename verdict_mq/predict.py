@@ -40,6 +40,9 @@ def main() -> None:
                     {
                         "task": record.task,
                         "question_id": record.meta.get("question_id"),
+                        "reply_id": record.meta.get("reply_id"),
+                        "post_id": record.meta.get("post_id"),
+                        "fold": record.meta.get("fold"),
                         "gold": record.answer,
                         "pred": pred,
                         "conf": float(probs[pred]),
