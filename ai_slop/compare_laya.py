@@ -129,8 +129,11 @@ def main() -> None:
 
     def capture_update(optimizer, _values, _keywords):
         nonlocal actual_updates
+        if not isinstance(optimizer, torch.optim.AdamW):
+            return
         actual_updates += 1
         updates.write(json.dumps({"update": actual_updates,
+            "optimizer_type": type(optimizer).__name__,
             "learning_rates": [group["lr"] for group in optimizer.param_groups],
             "seconds": time.monotonic()-started})+"\n")
         updates.flush()
