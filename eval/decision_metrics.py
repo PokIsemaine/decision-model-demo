@@ -42,11 +42,7 @@ def binary_metrics(rows: list[dict[str, Any]], threshold: float) -> dict[str, An
     alert_count = tp + fp
     precision = tp / alert_count if alert_count else None
     recall = tp / (tp + fn) if tp + fn else 0.0
-    f1 = (
-        2 * precision * recall / (precision + recall)
-        if precision is not None and precision + recall
-        else None
-    )
+    f1 = 2 * tp / (2 * tp + fp + fn) if alert_count else None
     accuracy = (tp + tn) / len(rows) if rows else 0.0
     return {
         "threshold": threshold,

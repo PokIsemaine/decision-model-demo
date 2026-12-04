@@ -1,0 +1,5 @@
+189d9b9940402f2de0a1386511ffa3cfd7f38c2662a259b2e4cf84778c9d401f  uv.lock
+facb5e11cd8b2ecf99edc874b2ebe036f6f77121bd9ddf0a1b93067c611a1d30  data/ai_slop/fold-1/ai_slop_train.jsonl
+0e4b7e6641343f1f9c90a8da424232900dd0a48ba0e94310d4acbb7e8114a980  data/ai_slop/fold-1/ai_slop_val.jsonl
+e23eeafcaee513781802d02a0fe8dd9338234deb675d633ef88daff0ee8fc662  data/ai_slop/fold-1/laya_train.jsonl
+6e4101740fa2ef21bd4ceffaccff3b95b75566f5a0634a5a4620e3c81414e4d8  data/ai_slop/fold-1/laya_val.jsonl

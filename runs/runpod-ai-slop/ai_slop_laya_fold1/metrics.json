@@ -1,0 +1,156 @@
+{
+  "ranking": {
+    "roc_auc": 0.5578703703703703,
+    "pr_auc": 0.2724169177011524,
+    "prevalence": 0.25
+  },
+  "calibration": {
+    "ece": 0.3214395833333333,
+    "brier": 0.29063994020833334
+  },
+  "argmax_0_5": {
+    "threshold": 0.5,
+    "n": 48,
+    "tp": 0,
+    "fp": 7,
+    "tn": 29,
+    "fn": 12,
+    "alerts": 7,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.6041666666666666,
+    "alert_rate": 0.14583333333333334,
+    "miss_rate": 1.0
+  },
+  "action": {
+    "threshold": 0.65,
+    "n": 48,
+    "tp": 0,
+    "fp": 7,
+    "tn": 29,
+    "fn": 12,
+    "alerts": 7,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.6041666666666666,
+    "alert_rate": 0.14583333333333334,
+    "miss_rate": 1.0
+  },
+  "selective": {
+    "coverage": 0.9375,
+    "risk": 0.35555555555555557,
+    "n": 45
+  },
+  "no_skill": {
+    "all_human": {
+      "accuracy": 0.75,
+      "f1": null,
+      "pr_auc": 0.25,
+      "brier": 0.25
+    },
+    "all_ai": {
+      "accuracy": 0.25,
+      "f1": 0.4
+    }
+  },
+  "positives": 12,
+  "by_fold": {
+    "1": {
+      "ranking": {
+        "roc_auc": 0.5578703703703703,
+        "pr_auc": 0.2724169177011524,
+        "prevalence": 0.25
+      },
+      "calibration": {
+        "ece": 0.3214395833333333,
+        "brier": 0.29063994020833334
+      },
+      "argmax_0_5": {
+        "threshold": 0.5,
+        "n": 48,
+        "tp": 0,
+        "fp": 7,
+        "tn": 29,
+        "fn": 12,
+        "alerts": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "accuracy": 0.6041666666666666,
+        "alert_rate": 0.14583333333333334,
+        "miss_rate": 1.0
+      },
+      "action": {
+        "threshold": 0.65,
+        "n": 48,
+        "tp": 0,
+        "fp": 7,
+        "tn": 29,
+        "fn": 12,
+        "alerts": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "accuracy": 0.6041666666666666,
+        "alert_rate": 0.14583333333333334,
+        "miss_rate": 1.0
+      },
+      "selective": {
+        "coverage": 0.9375,
+        "risk": 0.35555555555555557,
+        "n": 45
+      },
+      "no_skill": {
+        "all_human": {
+          "accuracy": 0.75,
+          "f1": null,
+          "pr_auc": 0.25,
+          "brier": 0.25
+        },
+        "all_ai": {
+          "accuracy": 0.25,
+          "f1": 0.4
+        }
+      },
+      "positives": 12
+    }
+  },
+  "fold_mean_sd": {
+    "f1": [
+      NaN,
+      NaN
+    ],
+    "pr_auc": [
+      0.2724169177011524,
+      0.0
+    ],
+    "brier": [
+      0.29063994020833334,
+      0.0
+    ]
+  },
+  "cluster_bootstrap_95": {
+    "f1": [
+      null,
+      null
+    ],
+    "pr_auc": [
+      0.062037037037037036,
+      0.7702499129223267
+    ],
+    "roc_auc": [
+      0.3125,
+      0.8055555555555556
+    ],
+    "brier": [
+      0.11925253125,
+      0.4488620989849999
+    ],
+    "ece": [
+      0.11566000000000003,
+      0.50049
+    ]
+  }
+}

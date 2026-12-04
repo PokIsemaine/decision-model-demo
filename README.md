@@ -20,6 +20,10 @@ single-question Noul proxy, not a reproduction of the full prompt, thread mode
 or three-way category task. See [REPRODUCE_AI_SLOP.md](REPRODUCE_AI_SLOP.md) for
 the pinned inputs, grouped five-fold split, commands, artifacts and limits.
 
+The [Runpod AI reply run](runs/runpod-ai-slop/README.md) completes the real-data
+Laya pipeline from a fixed Git commit and locked environment. It includes an
+8-epoch result, timing and GPU observations, logs, and saved predictions.
+
 ## Status
 
 The synthetic fixture was executed on 2026-11-29. All three runs completed on

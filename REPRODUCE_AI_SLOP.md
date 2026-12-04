@@ -130,6 +130,11 @@ The quick-verification signal is:
 
 ## Reported results
 
+The original local results below are preserved. A fresh Runpod execution of the
+real AI reply case, including the locked environment, 1-epoch smoke, 8-epoch run,
+timings, GPU samples, raw logs and corrected evaluation, is documented in
+[runs/runpod-ai-slop/README.md](runs/runpod-ai-slop/README.md).
+
 Verdict-MQ five-fold OOF at the fixed 0.65 threshold:
 
 | metric | value |

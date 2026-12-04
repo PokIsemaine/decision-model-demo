@@ -1,0 +1,20 @@
+{
+  "training_source_commit": "ab559854b72cf57a666ca3aed1dac3d5926d8923",
+  "evaluator_sha256": "1b118277d3df8a2c047d2de6b6304344f63c858c82e714f64603369c77481920",
+  "threshold": 0.65,
+  "change": "F1 is zero when TP=0 and alerts exist; predictions and weights unchanged",
+  "raw_archive_sha256": "9ea5ab390c409657f075405b50606458890b26a35299166fb3eae8f20a6e76ba",
+  "downloaded_files_verified": 40,
+  "final_checkpoint_finite_tensors": 170,
+  "files": {
+    "ai_slop_laya_zeroshot_fold1/preds.jsonl": "aaf43681d7fa450d58d23bc68205ea8ab0925d9971a5affa3fbc4cccb8c9fd99",
+    "evaluation_corrected/baseline.json": "d10b8e76d56912a732c7f6113eec8aaf3202fe538adae4c4e85baa929ef32d30",
+    "evaluation_corrected/baseline.md": "63848254475a923ef44270eb9a69b39af318ed4daff9e95f23201db8b4264c2b",
+    "smoke/ai_slop_laya_fold1/preds.jsonl": "2cb97459cb2463c2db6ff53e553df1362f4b969224d72d25ce7a4ea193fa8c70",
+    "evaluation_corrected/smoke.json": "ac7fea2c403c89993fd1fe68a0bb904e3fcf98afd12dbc0287a4bc1d0a91b143",
+    "evaluation_corrected/smoke.md": "aeb4e262ef4d589a3c835e26fbb877f489751f5f7c95e6d7def7ca468af2e85c",
+    "ai_slop_laya_fold1/preds.jsonl": "30ef3f98d170886a4cf1c22ee3492ed3893fc9f7745619b99feb0d8dc5681508",
+    "evaluation_corrected/full.json": "9469a2155afdbe61783d294169c4beb936afe292daefc9cd69b6b45ad07ff716",
+    "evaluation_corrected/full.md": "8a3bd593a30f79699ea67f829fa0cd7dc79b29e35b268b794ba67395d10c5ad8"
+  }
+}

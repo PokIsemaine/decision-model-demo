@@ -1,5 +1,7 @@
 runs/*/checkpoint/
 runs/*/checkpoint_latest/
+runs/**/checkpoint/
+runs/**/checkpoint_latest/
 vendor/
 data/generated/
 __pycache__/

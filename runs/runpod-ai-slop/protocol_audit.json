@@ -1,0 +1,24 @@
+{
+  "evaluation_overlap": {
+    "reply_id": 0,
+    "post_id": 0,
+    "author_handle": 9
+  },
+  "gradient_rows": 172,
+  "calibration_rows": 19,
+  "evaluation_rows": 48,
+  "gradient_calibration_shared_posts": 9,
+  "evaluation_token_budgets": {
+    "512": {
+      "truncated_rows": 0,
+      "reply_ids": []
+    },
+    "1024": {
+      "truncated_rows": 0,
+      "reply_ids": []
+    }
+  },
+  "base_max_len": 1024,
+  "finetune_max_len": 512,
+  "scope": "retrospective single-fold pipeline check; no RLCD-only causal claim"
+}

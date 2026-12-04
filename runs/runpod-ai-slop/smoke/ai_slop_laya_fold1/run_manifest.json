@@ -1,0 +1,56 @@
+{
+  "created_at": "2026-12-04T19:41:28.610652+00:00",
+  "git_head": "ab559854b72cf57a666ca3aed1dac3d5926d8923",
+  "base_path": "/workspace/hf-cache/models--convaiinnovations--laya-multilingual/snapshots/2ff4decc16921d75e8c311e69d088c68a660a17e",
+  "base_model_revision": "2ff4decc16921d75e8c311e69d088c68a660a17e",
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "transformers": "5.24.1",
+    "datasets": "5.2.0",
+    "laya": "0.5.6"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 595.112.07",
+  "environment": {
+    "EPOCHS": "1",
+    "MICRO_BATCH": null,
+    "GRAD_ACCUM": null,
+    "MAX_LEN": "512",
+    "LOSS": null,
+    "LAYA_REVISION": "2ff4decc16921d75e8c311e69d088c68a660a17e",
+    "HF_HOME": "/workspace/hf-cache",
+    "RUN_ROOT": "/workspace/decision-model-demo/runs/runpod-ai-slop/smoke"
+  },
+  "files": {
+    "data/ai_slop/fold-1/laya_train.jsonl": "e23eeafcaee513781802d02a0fe8dd9338234deb675d633ef88daff0ee8fc662",
+    "data/ai_slop/fold-1/laya_val.jsonl": "6e4101740fa2ef21bd4ceffaccff3b95b75566f5a0634a5a4620e3c81414e4d8",
+    "data/ai_slop/manifest.json": "cb861cb7c7395814db08a2da9d5d0a5e65ad3eb55b14f12454e50f2787382eb4",
+    "data/ai_slop/laya_questions.json": "7a4b4635f4ea73b377bf399c423ac1a18926b593aa451b23805de52f7eca2b39",
+    "pyproject.toml": "18cef5bc2aa23d429374dbe512c99a695fa328f64f81f32bf9e69a3e58ddcb1d",
+    "uv.lock": "189d9b9940402f2de0a1386511ffa3cfd7f38c2662a259b2e4cf84778c9d401f"
+  },
+  "outputs": {
+    "metrics.md": "b2f3d47d7388f5780c8d4dc0d70d44eebbe4d1dc614fdec3a76765499c82f345",
+    "metrics.json": "df1dd1753a70c8ee1e37a0883440810546faab5440c0270b58415d149b820e24",
+    "preds.jsonl": "2cb97459cb2463c2db6ff53e553df1362f4b969224d72d25ce7a4ea193fa8c70",
+    "train_report.json": "ec2885df5207d8535f046e986fd9b63f99f582a691098903d77e4a55105d18cd",
+    "epoch_loss.json": "7a15d1d8d3c2281cd2155afacbe850eaea791ccc0173606e5a3309b977f5cc07",
+    "run.log": "a2180fb9fc43e7821c1f42d4cd547881649e0b4e70403077a6b1cd29dc23d9f7",
+    "hardware.txt": "42f0bfc9cdf7bee68f8c0ca36e4727197c24e499b27c564cffaa8ebfea23e2d8",
+    "checkpoint/train_report.json": "ec2885df5207d8535f046e986fd9b63f99f582a691098903d77e4a55105d18cd",
+    "checkpoint/questions.json": "d2c957561faacb38141cd6c7760200fcc34fefb358dcab6e79f7de826361b117",
+    "checkpoint/rl_agent_config.json": "955597bc46b5fc5b1d4b121fe1eef76ed04cbbb24c0989000a8872fb7b9d3918",
+    "checkpoint/model.safetensors": "4c42c1fe5b2ecc6ff22aed63df5e6962d5058e3630cabd79e2a245827a3949c8",
+    "checkpoint/tokenizer/tokenizer_config.json": "f2ff584a8f78ac9f3b6fd0afcf9ab310e41c2d445ef628f9ab4b0d594e992b7a",
+    "checkpoint/tokenizer/tokenizer.json": "dbba919c6e5e492bc22beb80abb64e6fcc7e8744dc696e8388b8c977767afa4b",
+    "checkpoint/encoder/config.json": "0f85b68bf41dd5dc87eac240d93e0205ad4e5e18e17a51a0acdf5c9a862b36cd",
+    "checkpoint/checkpoint_latest/train_report.json": "ec2885df5207d8535f046e986fd9b63f99f582a691098903d77e4a55105d18cd",
+    "checkpoint/checkpoint_latest/questions.json": "d2c957561faacb38141cd6c7760200fcc34fefb358dcab6e79f7de826361b117",
+    "checkpoint/checkpoint_latest/rl_agent_config.json": "955597bc46b5fc5b1d4b121fe1eef76ed04cbbb24c0989000a8872fb7b9d3918",
+    "checkpoint/checkpoint_latest/model.safetensors": "4c42c1fe5b2ecc6ff22aed63df5e6962d5058e3630cabd79e2a245827a3949c8",
+    "checkpoint/checkpoint_latest/tokenizer/tokenizer.json": "dbba919c6e5e492bc22beb80abb64e6fcc7e8744dc696e8388b8c977767afa4b",
+    "checkpoint/checkpoint_latest/tokenizer/tokenizer_config.json": "bb135a9337286a06936ef5ca4cca89a09e2e270080ab6bbaab4eabfbd339e014",
+    "checkpoint/checkpoint_latest/encoder/config.json": "0f85b68bf41dd5dc87eac240d93e0205ad4e5e18e17a51a0acdf5c9a862b36cd"
+  }
+}
