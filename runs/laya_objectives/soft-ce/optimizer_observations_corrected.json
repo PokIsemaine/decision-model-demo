@@ -1,0 +1,6 @@
+{
+  "actual_adamw_training_steps": 85,
+  "planned_adamw_training_steps": 88,
+  "calibration_lbfgs_step_calls": 1,
+  "note": "The initial global hook also observed the separate LBFGS temperature fit; source Laya 0.5.6 calibrate.py uses one parameter group with lr=0.1. The 85 training events have the encoder/head parameter groups. Raw telemetry is preserved; the current hook filters to AdamW. This changes observation only, not weights or gradients."
+}

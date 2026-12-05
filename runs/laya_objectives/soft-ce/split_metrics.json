@@ -1,0 +1,368 @@
+{
+  "training": {
+    "raw": {
+      "ranking": {
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "prevalence": 0.26744186046511625
+      },
+      "calibration": {
+        "ece": 0.00018970017118093775,
+        "brier": 2.4781362085026353e-07
+      },
+      "argmax_0_5": {
+        "threshold": 0.5,
+        "n": 172,
+        "tp": 46,
+        "fp": 0,
+        "tn": 126,
+        "fn": 0,
+        "alerts": 46,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "alert_rate": 0.26744186046511625,
+        "miss_rate": 0.0
+      },
+      "action": {
+        "threshold": 0.65,
+        "n": 172,
+        "tp": 46,
+        "fp": 0,
+        "tn": 126,
+        "fn": 0,
+        "alerts": 46,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "alert_rate": 0.26744186046511625,
+        "miss_rate": 0.0
+      },
+      "selective": {
+        "coverage": 1.0,
+        "risk": 0.0,
+        "n": 172
+      },
+      "no_skill": {
+        "all_human": {
+          "accuracy": 0.7325581395348837,
+          "f1": null,
+          "pr_auc": 0.26744186046511625,
+          "brier": 0.26744186046511625
+        },
+        "all_ai": {
+          "accuracy": 0.26744186046511625,
+          "f1": 0.4220183486238532
+        }
+      },
+      "cross_entropy": 0.00018982434329924104,
+      "positives": 46
+    },
+    "calibrated": {
+      "ranking": {
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "prevalence": 0.26744186046511625
+      },
+      "calibration": {
+        "ece": 0.07010629206163566,
+        "brier": 0.006788517187017156
+      },
+      "argmax_0_5": {
+        "threshold": 0.5,
+        "n": 172,
+        "tp": 46,
+        "fp": 0,
+        "tn": 126,
+        "fn": 0,
+        "alerts": 46,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "alert_rate": 0.26744186046511625,
+        "miss_rate": 0.0
+      },
+      "action": {
+        "threshold": 0.65,
+        "n": 172,
+        "tp": 46,
+        "fp": 0,
+        "tn": 126,
+        "fn": 0,
+        "alerts": 46,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "alert_rate": 0.26744186046511625,
+        "miss_rate": 0.0
+      },
+      "selective": {
+        "coverage": 1.0,
+        "risk": 0.0,
+        "n": 172
+      },
+      "no_skill": {
+        "all_human": {
+          "accuracy": 0.7325581395348837,
+          "f1": null,
+          "pr_auc": 0.26744186046511625,
+          "brier": 0.26744186046511625
+        },
+        "all_ai": {
+          "accuracy": 0.26744186046511625,
+          "f1": 0.4220183486238532
+        }
+      },
+      "cross_entropy": 0.07379019729723588,
+      "positives": 46
+    }
+  },
+  "calibration": {
+    "raw": {
+      "ranking": {
+        "roc_auc": 0.9,
+        "pr_auc": 0.775,
+        "prevalence": 0.21052631578947367
+      },
+      "calibration": {
+        "ece": 0.1876848189390723,
+        "brier": 0.1626173346540207
+      },
+      "argmax_0_5": {
+        "threshold": 0.5,
+        "n": 19,
+        "tp": 3,
+        "fp": 2,
+        "tn": 13,
+        "fn": 1,
+        "alerts": 5,
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1": 0.6666666666666666,
+        "accuracy": 0.8421052631578947,
+        "alert_rate": 0.2631578947368421,
+        "miss_rate": 0.25
+      },
+      "action": {
+        "threshold": 0.65,
+        "n": 19,
+        "tp": 2,
+        "fp": 2,
+        "tn": 13,
+        "fn": 2,
+        "alerts": 4,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "accuracy": 0.7894736842105263,
+        "alert_rate": 0.21052631578947367,
+        "miss_rate": 0.5
+      },
+      "selective": {
+        "coverage": 0.9473684210526315,
+        "risk": 0.16666666666666666,
+        "n": 18
+      },
+      "no_skill": {
+        "all_human": {
+          "accuracy": 0.7894736842105263,
+          "f1": null,
+          "pr_auc": 0.21052631578947367,
+          "brier": 0.21052631578947367
+        },
+        "all_ai": {
+          "accuracy": 0.21052631578947367,
+          "f1": 0.34782608695652173
+        }
+      },
+      "cross_entropy": 0.7644932333137262,
+      "positives": 4
+    },
+    "calibrated": {
+      "ranking": {
+        "roc_auc": 0.9,
+        "pr_auc": 0.775,
+        "prevalence": 0.21052631578947367
+      },
+      "calibration": {
+        "ece": 0.15099698653532426,
+        "brier": 0.11915504173834035
+      },
+      "argmax_0_5": {
+        "threshold": 0.5,
+        "n": 19,
+        "tp": 3,
+        "fp": 2,
+        "tn": 13,
+        "fn": 1,
+        "alerts": 5,
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1": 0.6666666666666666,
+        "accuracy": 0.8421052631578947,
+        "alert_rate": 0.2631578947368421,
+        "miss_rate": 0.25
+      },
+      "action": {
+        "threshold": 0.65,
+        "n": 19,
+        "tp": 2,
+        "fp": 2,
+        "tn": 13,
+        "fn": 2,
+        "alerts": 4,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "accuracy": 0.7894736842105263,
+        "alert_rate": 0.21052631578947367,
+        "miss_rate": 0.5
+      },
+      "selective": {
+        "coverage": 0.8947368421052632,
+        "risk": 0.17647058823529413,
+        "n": 17
+      },
+      "no_skill": {
+        "all_human": {
+          "accuracy": 0.7894736842105263,
+          "f1": null,
+          "pr_auc": 0.21052631578947367,
+          "brier": 0.21052631578947367
+        },
+        "all_ai": {
+          "accuracy": 0.21052631578947367,
+          "f1": 0.34782608695652173
+        }
+      },
+      "cross_entropy": 0.3572157237495725,
+      "positives": 4
+    }
+  },
+  "evaluation": {
+    "raw": {
+      "ranking": {
+        "roc_auc": 0.8078703703703703,
+        "pr_auc": 0.5475360525989816,
+        "prevalence": 0.25
+      },
+      "calibration": {
+        "ece": 0.27472022738511326,
+        "brier": 0.277298483373006
+      },
+      "argmax_0_5": {
+        "threshold": 0.5,
+        "n": 48,
+        "tp": 10,
+        "fp": 13,
+        "tn": 23,
+        "fn": 2,
+        "alerts": 23,
+        "precision": 0.43478260869565216,
+        "recall": 0.8333333333333334,
+        "f1": 0.5714285714285714,
+        "accuracy": 0.6875,
+        "alert_rate": 0.4791666666666667,
+        "miss_rate": 0.16666666666666666
+      },
+      "action": {
+        "threshold": 0.65,
+        "n": 48,
+        "tp": 9,
+        "fp": 12,
+        "tn": 24,
+        "fn": 3,
+        "alerts": 21,
+        "precision": 0.42857142857142855,
+        "recall": 0.75,
+        "f1": 0.5454545454545454,
+        "accuracy": 0.6875,
+        "alert_rate": 0.4375,
+        "miss_rate": 0.25
+      },
+      "selective": {
+        "coverage": 0.9583333333333334,
+        "risk": 0.30434782608695654,
+        "n": 46
+      },
+      "no_skill": {
+        "all_human": {
+          "accuracy": 0.75,
+          "f1": null,
+          "pr_auc": 0.25,
+          "brier": 0.25
+        },
+        "all_ai": {
+          "accuracy": 0.25,
+          "f1": 0.4
+        }
+      },
+      "cross_entropy": 1.2399525620664624,
+      "positives": 12
+    },
+    "calibrated": {
+      "ranking": {
+        "roc_auc": 0.8078703703703703,
+        "pr_auc": 0.5475360525989816,
+        "prevalence": 0.25
+      },
+      "calibration": {
+        "ece": 0.1594740736940351,
+        "brier": 0.18539518618952128
+      },
+      "argmax_0_5": {
+        "threshold": 0.5,
+        "n": 48,
+        "tp": 10,
+        "fp": 13,
+        "tn": 23,
+        "fn": 2,
+        "alerts": 23,
+        "precision": 0.43478260869565216,
+        "recall": 0.8333333333333334,
+        "f1": 0.5714285714285714,
+        "accuracy": 0.6875,
+        "alert_rate": 0.4791666666666667,
+        "miss_rate": 0.16666666666666666
+      },
+      "action": {
+        "threshold": 0.65,
+        "n": 48,
+        "tp": 8,
+        "fp": 10,
+        "tn": 26,
+        "fn": 4,
+        "alerts": 18,
+        "precision": 0.4444444444444444,
+        "recall": 0.6666666666666666,
+        "f1": 0.5333333333333333,
+        "accuracy": 0.7083333333333334,
+        "alert_rate": 0.375,
+        "miss_rate": 0.3333333333333333
+      },
+      "selective": {
+        "coverage": 0.8958333333333334,
+        "risk": 0.27906976744186046,
+        "n": 43
+      },
+      "no_skill": {
+        "all_human": {
+          "accuracy": 0.75,
+          "f1": null,
+          "pr_auc": 0.25,
+          "brier": 0.25
+        },
+        "all_ai": {
+          "accuracy": 0.25,
+          "f1": 0.4
+        }
+      },
+      "cross_entropy": 0.5255523936341272,
+      "positives": 12
+    }
+  }
+}

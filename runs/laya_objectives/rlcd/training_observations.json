@@ -1,0 +1,8 @@
+{
+  "actual_optimizer_steps": 79,
+  "planned_optimizer_steps": 88,
+  "micro_steps": 1376,
+  "seconds": 894.6447742359887,
+  "peak_cuda_allocated_bytes": 6482754560,
+  "peak_cuda_reserved_bytes": 6570377216
+}

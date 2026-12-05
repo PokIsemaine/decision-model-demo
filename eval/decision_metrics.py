@@ -249,7 +249,11 @@ def markdown(summary: dict[str, Any], title: str) -> str:
         "| fold | n | positives | alerts | precision | recall | miss rate | F1 | PR-AUC / AP | Brier |",
         "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
     ]
-    for fold, item in sorted(summary["by_fold"].items(), key=lambda pair: int(pair[0])):
+    def fold_key(pair: tuple[str, Any]) -> tuple[int, int, str]:
+        name = pair[0]
+        return (1, 0, name) if name == "unknown" else (0, int(name), "")
+
+    for fold, item in sorted(summary["by_fold"].items(), key=fold_key):
         action_fold = item["action"]
         lines.append(
             f"| {fold} | {action_fold['n']} | {item['positives']} | {action_fold['alerts']} | "

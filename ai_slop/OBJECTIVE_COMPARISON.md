@@ -28,6 +28,56 @@ hard-label cross-entropy.
 - Freeze budgets and thresholds before running. No best-epoch selection, tuning
   or repeated seed search using the 48 final-evaluation rows.
 
+## Results
+
+One seed, fold 1, the same 48 held-out rows for every column. `T=1` is the
+checkpoint's raw output; `fitted` applies the checkpoint's temperature map.
+
+| Run | Updates | Train acc | Train Brier | Calib Brier (T=1 → fitted) | Alerts | TP/FP/FN | F1 | AP | Brier (T=1 → fitted) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Zero-shot | – | – | – | – | 47 | 11/36/1 | 0.373 | 0.188 | 0.751 |
+| Cross-entropy | 85/88 | 1.000 | <0.001 | 0.163 → 0.119 | 18 | 8/10/4 | 0.533 | 0.548 | 0.277 → 0.185 |
+| RLCD | 79/88 | 0.988 | 0.012 | 0.158 → 0.123 | 29 | 10/19/2 | 0.488 | 0.349 | 0.436 → 0.328 |
+
+Alerts, F1 and AP use the fitted temperature for the two trained runs. Calibration
+rows are the 19 rows Laya holds out of the 191 training-file rows; they receive no
+gradient updates but share posts with the gradient rows.
+
+Both training objectives move the action and the ranking away from the
+zero-shot model, which alerts on 47 of 48 rows. Neither is a clean win. On this
+split, cross-entropy is ahead on every reported metric, and it is the only run
+that beats both no-skill references: always reporting 0 gives Brier 0.25, and a
+constant score gives AP 0.25. RLCD's fitted Brier of 0.328 is worse than always
+reporting 0, so its probabilities are less usable than a constant, even though
+its AP of 0.349 shows it does rank AI replies above chance.
+
+RLCD's fit is concentrated on the gradient rows: near-perfect training scores,
+held-out probabilities worse than a constant. The reward term did not buy
+probability quality on unseen rows here.
+
+## Actual versus planned updates
+
+The loop plans 88 optimizer updates and both runs fall short: 85 for
+cross-entropy and 79 for RLCD. (The cross-entropy run predates the hook filter:
+its `training_observations.json` reports 86 because it also counted the LBFGS
+temperature fit; `optimizer_observations_corrected.json` isolates the 85 AdamW
+updates.) `ai_slop/probe_amp_updates.py` records every
+accumulation window instead of only the applied updates. In a one-epoch RLCD
+probe, the first five windows at the start of training carried non-finite
+scaled gradients; AMP skipped them and halved the loss scale from 65536 to
+2048, after which updates resumed (6 of the probe's 11 windows were skipped in
+total). This is consistent with the RLCD term: the
+Gaussian log-density is divided by `2 * sigma ** 2`, and sigma anneals to 0.1,
+so its gradient magnitude grows by about 100x relative to the reported logits.
+The shortfall therefore is an AMP overflow effect, not a change in the loop, and
+it means "8 epochs" is not exactly the same number of weight updates under the
+two objectives. RLCD still reached 0.988 training accuracy, so the gap on the
+held-out rows is not an under-training artifact.
+
+The Laya 0.5.6 package documents the same direction independently:
+`loss="soft-ce"` exists because upstream issue #741 measured no gain from the
+extra term on the typed-decisions split.
+
 Training-row performance diagnoses fitting. Calibration-row performance before
 temperature fitting diagnoses behavior on rows without gradient updates; its
 post-temperature metrics measure calibration fit, not independent validation.
