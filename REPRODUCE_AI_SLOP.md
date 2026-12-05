@@ -101,6 +101,24 @@ FOLD=1 PYTHON="$PY" bash ai_slop/run_laya_zeroshot.sh
 FOLDS=1 PYTHON="$PY" bash ai_slop/run_laya.sh
 ```
 
+### Paired objective comparison, fold 1
+
+`ai_slop/compare_laya.py` replaces the single-objective loop for the
+cross-entropy versus RLCD comparison. Both runs use 8 epochs, seed 201,
+micro-batch 1, accumulation 16, max length 512, and differ only in `--loss`:
+
+```bash
+BASE=$(.venv/bin/python -c 'from huggingface_hub import snapshot_download; print(snapshot_download(repo_id="convaiinnovations/laya-multilingual", revision="2ff4decc16921d75e8c311e69d088c68a660a17e"))')
+.venv/bin/python ai_slop/compare_laya.py --base "$BASE" --loss soft-ce \
+  --out runs/laya_objectives/soft-ce
+.venv/bin/python ai_slop/compare_laya.py --base "$BASE" --loss rlcd \
+  --out runs/laya_objectives/rlcd
+```
+
+Protocol, results and limits are in `ai_slop/OBJECTIVE_COMPARISON.md`; the
+saved artefacts are described in `runs/laya_objectives/README.md`. The run
+needs an empty output directory and a CUDA device with roughly 6 GB.
+
 The current packaged action threshold is 0.65. The frozen regression file's
 header records 0.64; this experiment evaluates against the current plugin
 threshold and does not tune either value on a validation fold.
