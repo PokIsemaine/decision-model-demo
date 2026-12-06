@@ -25,7 +25,7 @@ def main() -> None:
     for path in sorted(args.runs.glob(f"ai_slop_{args.route}_fold*/preds.jsonl")):
         fold_rows = [
             json.loads(line)
-            for line in path.read_text(encoding="utf-8").splitlines()
+            for line in path.read_text(encoding="utf-8").split("\n")
             if line.strip()
         ]
         fold = int(path.parent.name.rsplit("fold", 1)[-1])
